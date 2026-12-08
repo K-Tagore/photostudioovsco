@@ -17,7 +17,7 @@ const services = [
 
 /* ====== EDIT THESE ====== */
 const CURRENCY = '₹';
-const WHATSAPP = '919999999999';   // your WhatsApp number with country code, no + or spaces
+const WHATSAPP = '918096735602';   // your WhatsApp number with country code, no + or spaces
 const SLOTS = ['10:00 AM','12:00 PM','02:00 PM','04:00 PM','06:00 PM'];
 const packages = {
   'Wedding Session': [
@@ -99,7 +99,7 @@ function App(){
       PHOTOGRAPHY • MOMENTS • STORIES
     </p>
 
-    <h1>OVASCO PHOTOGRAPHYs</h1>
+    <h1>VISION CRAFT PHOTOGRAPHYs</h1>
 
     <p className="subline">
       PHOTOGRAPHY MOMENTS CAPTURED — NATURALLY
@@ -181,9 +181,9 @@ function App(){
 </main>
 
 <footer id="contact">
-  <h2>ICONI PHOTOGRAPHY</h2>
+  <h2>VISION CRAFT PHOTOGRAPHY</h2>
   <p>Making memories last, one frame at a time.</p>
-  <p>© 2026 ICONI Photography</p>
+  <p>visioncraftphotography444@gmail.com</p>
 </footer>
 
 </div>
